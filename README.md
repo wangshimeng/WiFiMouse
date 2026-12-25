@@ -86,6 +86,8 @@ View and interact with your computer remotely from your phone.
 - Remote desktop interaction
 - Access your computer when you're away from your desk
 
+
+![Wireless Mouse](assets/1.png) ![Wireless Keyboard](assets/2.png)
 ---
 
 ## How It Works
