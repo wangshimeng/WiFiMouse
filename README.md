@@ -8,6 +8,7 @@ Whether you're working, presenting, watching movies, managing files, or entering
 
 **Your phone. Your computer. One powerful remote control.**
 
+
 [Official Website](https://wifimouse.necta.us) · [Google Play](https://play.google.com/store/apps/details?id=com.necta.wifimousefree)
 
 
@@ -86,9 +87,32 @@ View and interact with your computer remotely from your phone.
 - Remote desktop interaction
 - Access your computer when you're away from your desk
 
-
-![Wireless Mouse](assets/1.png) ![Wireless Keyboard](assets/2.png)
----
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/1.png" width="100%">
+      <br>
+      <b>Wireless Mouse</b>
+    </td>
+    <td align="center">
+      <img src="assets/2.png" width="100%">
+      <br>
+      <b>Remote Media</b>
+    </td>
+  </tr>
+  <!-- <tr>
+    <td align="center">
+      <img src="assets/media-remote.png" width="100%">
+      <br>
+      <b>Media Remote</b>
+    </td>
+    <td align="center">
+      <img src="assets/pc-control.png" width="100%">
+      <br>
+      <b>PC Control</b>
+    </td>
+  </tr> -->
+</table>
 
 ## How It Works
 
