@@ -10,6 +10,8 @@ Whether you're working, presenting, watching movies, managing files, or entering
 
 [Official Website](https://wifimouse.necta.us) · [Google Play](https://play.google.com/store/apps/details?id=com.necta.wifimousefree)
 
+
+![WiFi Mouse - Wireless Mouse and PC Remote](assets/feature.png)
 ---
 
 ## Features
