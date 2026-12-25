@@ -1,6 +1,6 @@
 # How to Connect WiFi Mouse to Your Computer
 
-WiFi Mouse connects your Android phone to a computer running Mouse Server over a local network.
+WiFi Mouse connects your phone to a computer running Mouse Server over a local network.
 
 Follow the steps below to get connected.
 
@@ -16,9 +16,9 @@ Mouse Server runs on your computer and allows WiFi Mouse to discover and connect
 
 You can find the computer software on the [official WiFi Mouse website](https://wifimouse.necta.us).
 
-## 2. Connect Your Android Phone
+## 2. Connect Your Phone
 
-1. Open WiFi Mouse on your Android phone.
+1. Open WiFi Mouse on your Android/iPhone.
 2. The app searches for available computers running Mouse Server on your local network.
 3. Available computers appear in the device list.
 4. Tap the computer you want to connect to.
