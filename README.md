@@ -230,7 +230,8 @@ Yes. WiFi Mouse has a Free version. A Pro version is also available with additio
 - [How WiFi Mouse Works](docs/how-it-works.md) – Learn how device discovery, connections, and data communication work.
 - [Connection Guide](docs/connection-guide.md) – Learn how to connect your phone to a computer.
 - [Features](docs/features.md) – Explore the mouse, keyboard, remote control, and other features.
-
+- [Troubleshooting](docs/troubleshooting.md) – Solutions to common connection and control problems.
+  
 ---
 ## About WiFi Mouse
 
