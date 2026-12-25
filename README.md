@@ -225,7 +225,13 @@ Yes. WiFi Mouse provides supported Internet-based features, including remote des
 Yes. WiFi Mouse has a Free version. A Pro version is also available with additional features.
 
 ---
+## Documentation
 
+- [How WiFi Mouse Works](docs/how-it-works.md) – Learn how device discovery, connections, and data communication work.
+- [Connection Guide](docs/connection-guide.md) – Learn how to connect your Android phone to a computer.
+
+
+---
 ## About WiFi Mouse
 
 WiFi Mouse is developed by **Necta LLC**.
