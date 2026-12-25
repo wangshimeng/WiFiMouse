@@ -100,18 +100,18 @@ View and interact with your computer remotely from your phone.
       <b>Remote Media</b>
     </td>
   </tr>
-  <!-- <tr>
+  <tr>
     <td align="center">
-      <img src="assets/media-remote.png" width="100%">
+      <img src="assets/3.png" width="100%">
       <br>
       <b>Media Remote</b>
     </td>
     <td align="center">
-      <img src="assets/pc-control.png" width="100%">
+      <img src="assets/4.png" width="100%">
       <br>
       <b>PC Control</b>
     </td>
-  </tr> -->
+  </tr>
 </table>
 
 ## How It Works
