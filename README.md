@@ -90,26 +90,26 @@ View and interact with your computer remotely from your phone.
 <table>
   <tr>
     <td align="center">
-      <img src="assets/1.png" width="100%">
+      <img src="assets/1.png" width="160">
       <br>
-      <b>Wireless Mouse</b>
+      <b>Wireless Mouse, Keyboard & touchpad</b>
     </td>
     <td align="center">
-      <img src="assets/2.png" width="100%">
+      <img src="assets/2.png" width="160">
       <br>
-      <b>Remote Media</b>
+      <b>Media Remote</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/3.png" width="100%">
+      <img src="assets/3.png" width="160">
       <br>
-      <b>Media Remote</b>
+      <b>File explorer and more</b>
     </td>
     <td align="center">
-      <img src="assets/4.png" width="100%">
+      <img src="assets/4.png" width="160">
       <br>
-      <b>PC Control</b>
+      <b>Remote desktop</b>
     </td>
   </tr>
 </table>
